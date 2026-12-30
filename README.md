@@ -279,5 +279,30 @@ The [Launch Guide](https://www.toolpromos.com/launch-guide) recommends a multi-p
 
 * * *
 
+## Related projects
+
+Other documentation and tool repositories under [xilige1986](https://github.com/xilige1986):
+
+**Product launch & discovery platforms**
+
+| Project | Description | Repository |
+| --- | --- | --- |
+| [DirArc](https://www.dirarc.com) | Weekly product launch platform and startup directory — not just products, share your stories too | [xilige1986/dirarc](https://github.com/xilige1986/dirarc) |
+| [DirVibe](https://www.dirvibe.com) | Weekly product launch platform and startup directory for indie makers | [xilige1986/dirvibe](https://github.com/xilige1986/dirvibe) |
+| [GoDirX](https://www.godirx.com) | Product launch and promotion platform for AI projects and digital products | [xilige1986/godirx](https://github.com/xilige1986/godirx) |
+| [ToolPromos](https://www.toolpromos.com) | Product promotion and launch platform for quality backlinks and domain authority | [xilige1986/toolpromos](https://github.com/xilige1986/toolpromos) **(this repository)** |
+| [Productooly](https://www.productooly.com) | Product marketing and guest post platform for long-tail SEO traffic | [xilige1986/productooly](https://github.com/xilige1986/productooly) |
+| [HiProducty](https://www.hiproducty.com) | AI tool launch and discovery platform with public Weekly & Monthly Best rankings | [xilige1986/hiproducty](https://github.com/xilige1986/hiproducty) |
+
+**B2B & foreign-trade growth**
+
+| Project | Description | Repository |
+| --- | --- | --- |
+| [OKRVV B2B](https://www.okrvv.com) | Free global B2B cross-border trade platform for suppliers, buyers, RFQs and exhibitions | [xilige1986/OKRVV-B2B](https://github.com/xilige1986/OKRVV-B2B) |
+| [OKRVV.cn (Aokweiwei)](https://www.okrvv.cn) | One-stop overseas customer acquisition and growth services for foreign-trade businesses | [xilige1986/xinai](https://github.com/xilige1986/xinai) |
+| B2B-huoke | Local visual B2B buyer discovery and follow-up tool (Node.js + SQLite + AI) | [xilige1986/B2B-huoke](https://github.com/xilige1986/B2B-huoke) |
+
+* * *
+
 *ToolPromos — not just products, share your stories too.*  
 *© 2026 ToolPromos. All rights reserved.*

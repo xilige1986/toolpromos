@@ -277,5 +277,30 @@ Score = 点赞数 + (评论数 × 2)
 
 * * *
 
+## 相关项目
+
+[xilige1986](https://github.com/xilige1986) 账号下的其他说明与工具仓库：
+
+**产品发布与发现平台**
+
+| 项目 | 简介 | 仓库 |
+| --- | --- | --- |
+| [DirArc](https://www.dirarc.com) | 每周产品发布与创业目录平台 —— 不只是产品，也分享你的故事 | [xilige1986/dirarc](https://github.com/xilige1986/dirarc) |
+| [DirVibe](https://www.dirvibe.com) | 面向独立开发者的每周产品发布与创业目录平台 | [xilige1986/dirvibe](https://github.com/xilige1986/dirvibe) |
+| [GoDirX](https://www.godirx.com) | 面向 AI 项目与数字产品的发布推广平台，帮助获取早期用户与反链 | [xilige1986/godirx](https://github.com/xilige1986/godirx) |
+| [ToolPromos](https://www.toolpromos.com) | 产品推广与发布平台，聚焦高质量反链与域名权重提升 | [xilige1986/toolpromos](https://github.com/xilige1986/toolpromos) **（本仓库）** |
+| [Productooly](https://www.productooly.com) | 产品营销与客座博客平台，侧重长尾 SEO 流量 | [xilige1986/productooly](https://github.com/xilige1986/productooly) |
+| [HiProducty](https://www.hiproducty.com) | AI 工具发布与发现平台，提供公开的每周 / 每月最佳榜单算法 | [xilige1986/hiproducty](https://github.com/xilige1986/hiproducty) |
+
+**B2B 与外贸获客**
+
+| 项目 | 简介 | 仓库 |
+| --- | --- | --- |
+| [OKRVV B2B](https://www.okrvv.com) | 免费全球 B2B 跨境贸易平台，连接中国供应商与海外买家，提供 RFQ、展会与物流 | [xilige1986/OKRVV-B2B](https://github.com/xilige1986/OKRVV-B2B) |
+| [OKRVV.cn (Aokweiwei)](https://www.okrvv.cn) | 奥克维维 —— 面向外贸企业的一站式海外获客增长服务（Google 广告、SEO、代运营、独立站） | [xilige1986/xinai](https://github.com/xilige1986/xinai) |
+| B2B-huoke | 本地可视化外贸买家挖掘与跟进工具（Node.js + SQLite + AI，免费无授权限制） | [xilige1986/B2B-huoke](https://github.com/xilige1986/B2B-huoke) |
+
+* * *
+
 *ToolPromos —— 不只是产品，也分享你的故事。*  
 *© 2026 ToolPromos. All rights reserved.*
